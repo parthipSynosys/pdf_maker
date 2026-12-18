@@ -1,0 +1,11 @@
+Keep work simple with your existing ERP, reduce training costs, and connect more modules whenever needed
+Data is entered once, which saves time and reduces mistakes. Both systems always stay in sync.
+Connect the Fleet Expense Manager to your company’s ERP expense module so fleet expenses can be managed alongside other business expenses
+Save time at month-end by keeping fleet and ERP records in sync, reducing the need for manual checks and comparisons
+Track driver attendance automatically when the vehicle ignition is turned on
+Update task status once in the fleet system, and the changes are reflected in the ERP without entering the same information again.
+Access fleet information through your existing ERP, reducing the need to switch between applications to find details.
+Integrate fleet maintenance reminders with your ERP to manage vehicle maintenance, including oil changes, tyre replacements, battery checks, and servicing, alongside other company expenses, such as office rent and utility bills, in one place.
+Integrate Task Manager with your ERP to keep tasks and status updates synchronised, ensuring everyone has the latest information without manual data entry
+Connect your fleet system to different ERPs based on your company’s needs, even if you use separate systems for expenses and maintenance
+When new employees, vehicles, or other records are created in your ERP, their details can be seamlessly transferred to the fleet system

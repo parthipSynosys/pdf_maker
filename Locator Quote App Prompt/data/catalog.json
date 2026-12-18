@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ibutton-pair",
+    "description": "Driver identification key and reader (iButton pair)",
+    "price": 55,
+    "recurring": false,
+    "bold": true,
+    "aliases": ["ibutton pair", "ibutton", "i button pair", "driver id", "driver identification", "driver identification key and reader", "ibutton reader"],
+    "note": null,
+    "hardwareModule": "iButton driver identification"
+  },
+  {
+    "id": "ibutton-key",
+    "description": "Additional driver key (iButton)",
+    "price": 25,
+    "recurring": false,
+    "bold": true,
+    "aliases": ["extra key", "additional key", "additional driver key", "ibutton key", "driver key", "extra ibutton"],
+    "note": "Additional driver key will cost AED {price}.",
+    "hardwareModule": null
+  },
+  {
+    "id": "lls",
+    "description": "Liquid level fuel sensor (LLS) Escort TD BLE, Bluetooth 4.0, country of origin: Russia",
+    "price": 800,
+    "recurring": false,
+    "bold": true,
+    "aliases": ["lls", "fuel sensor", "liquid level sensor", "fuel level sensor", "escort", "liquid level fuel sensor"],
+    "note": null,
+    "hardwareModule": "Liquid level fuel sensor"
+  },
+  {
+    "id": "dashcam",
+    "description": "Dashcam with 1080P front and cabin cameras, up to 512 GB memory capacity",
+    "price": 850,
+    "recurring": false,
+    "bold": true,
+    "dashcam": true,
+    "aliases": ["dashcam", "dash cam", "camera", "dashcam with 1080p", "dvr"],
+    "note": null,
+    "hardwareModule": "Dashcam"
+  },
+  {
+    "id": "memory-card",
+    "description": "Data storage card, 512 GB (memory card)",
+    "price": 220,
+    "recurring": false,
+    "bold": false,
+    "aliases": ["memory card", "sd card", "storage card", "data storage card", "512 gb card", "card"],
+    "note": null,
+    "hardwareModule": null
+  },
+  {
+    "id": "dashcam-subscription",
+    "description": "Dashcam yearly subscription: platform, cloud charges, live streaming",
+    "price": 150,
+    "recurring": true,
+    "bold": false,
+    "aliases": ["dashcam subscription", "platform", "dashcam platform", "live streaming", "cloud charges", "yearly subscription for platform"],
+    "note": null,
+    "hardwareModule": null
+  },
+  {
+    "id": "dashcam-installation",
+    "description": "Dashcam installation and configuration",
+    "price": 150,
+    "recurring": false,
+    "bold": false,
+    "aliases": ["dashcam installation", "installation", "installation and configuration", "dashcam install", "configuration"],
+    "note": null,
+    "hardwareModule": null
+  }
+]

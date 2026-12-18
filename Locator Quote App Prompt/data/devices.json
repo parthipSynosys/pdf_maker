@@ -1,0 +1,82 @@
+[
+  {
+    "model": "FMC130",
+    "label": "FMC130 (4G)",
+    "rowText": "GPS Tracking Device (**Teltonika FMC130 – 4G**), Installation by our Technicians at the Customer's premise and Software configuration. **(Country of Origin: Europe)**\n\n[ **3-year free replacement guarantee** ]",
+    "rentalBulletText": "GPS Tracking Device (Teltonika FMC130 – 4G), Installation by our Technicians at the Customer's premise and Software configuration. (Country of Origin: Europe)",
+    "asateelRowText": "Tracking Hardware Device (FMC-130) model is certified for Asateel. (Country of Origin: Europe)\n\nCertificate of Installation along with the support for Asateel Registration and Permits.\n\nEtisalat SIM card Data Cost\n\nInstallation at client premises\n\n[ 3-year free replacement guarantee ]",
+    "prices": {
+      "pro": 300,
+      "lite": 270,
+      "asateel": 500,
+      "rental": 0
+    },
+    "specs": [
+      "FMC130 is integrated with LTE",
+      "Real Time tracking.",
+      "Smart data acquisition based on time, distance, angle, speed delta, ignition and I/O events allow to have precise online tracker.",
+      "Sending acquired data via GPRS (TCP/IP and UDP/IP protocols).",
+      "Smart algorithm of GPRS connections for GPRS traffic saving.",
+      "Operating in roaming networks by preferred GSM providers list.",
+      "Events from I/O elements detection and sending via GPRS or SMS.",
+      "Deep Sleep mode (less than 6 mA power consumption).",
+      "Online Deep Sleep mode for constant connection with server.",
+      "Firmware and configuration update via GPRS (FOTA).",
+      "Integrated LiPo back-up battery.",
+      "GSM Anti-jamming detection.",
+      "Immobilizer function.",
+      "Trip start and end detection.",
+      "GPRS Mobile Station Class B.",
+      "Dimensions: L(65mm) x W(56.6mm) x H(26mm).",
+      "Integrated Li-Ion back-up battery."
+    ]
+  },
+  {
+    "model": "FMC230",
+    "label": "FMC230 (4G, waterproof)",
+    "rowText": "GPS Tracking Device (**Teltonika FMC230 – 4G**)- Waterproof, Installation by our Technicians at the Customer's premise and Software configuration. **(Country of Origin: Europe)**\n\n[ **3-year free replacement guarantee** ]",
+    "rentalBulletText": "GPS Tracking Device (Teltonika FMC230 – 4G)- Waterproof, Installation by our Technicians at the Customer's premise and Software configuration. (Country of Origin: Europe)",
+    "asateelRowText": null,
+    "prices": {
+      "pro": "TO BE PROVIDED",
+      "lite": "TO BE PROVIDED",
+      "asateel": "TO BE PROVIDED",
+      "rental": 0
+    },
+    "specs": "TO BE PROVIDED"
+  },
+  {
+    "model": "FMC150",
+    "label": "FMC150 (4G, CAN) – SecurePath",
+    "onlyPackages": [
+      "securepath"
+    ],
+    "rowText": null,
+    "securepathRowText": "Tracking Hardware Device (Teltonika **FMC150 – 4G**) for **SECUREPATH PREMIUM project**. Installation by our Technicians at the Client’s premise, Device Configurations. (Country of Origin: Europe)",
+    "rentalBulletText": null,
+    "asateelRowText": null,
+    "prices": {
+      "securepath": 300
+    },
+    "specs": [
+      "FMC150 is integrated with LTE",
+      "Real Time tracking.",
+      "Integrated CAN data processor which allows to read CAN data from a wide range of various vehicles, including light & electric vehicles, trucks and buses.",
+      "Smart data acquisition based on time, distance, angle, speed delta, ignition and I/O events allow to have precise online tracker.",
+      "Sending acquired data via GPRS (TCP/IPand UDP/IP protocols).",
+      "Smart algorithm of GPRS connections for GPRS traffic saving.",
+      "Operating in roaming networks by preferred GSM providers list.",
+      "Events from I/O elements detection and sending via GPRS or SMS.",
+      "Support Deep Sleep mode.",
+      "Online Deep Sleep mode for constant connection with server.",
+      "Firmware and configuration update via GPRS (FOTA).",
+      "Integrated LiPo back-up battery.",
+      "GSM Anti-jamming detection.",
+      "Immobilizer function.",
+      "Trip start and end detection.",
+      "GPRS Mobile Station Class B.",
+      "Dimensions: L(65mm) x W(56.6mm) x H(20.6mm).",
+      "Integrated Li-Ion back-up battery."
+    ]
+  }
+]

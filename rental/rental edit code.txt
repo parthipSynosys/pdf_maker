@@ -1,0 +1,55 @@
+
+exports.editLease = async (req, res) => {
+    try {
+        const { id } = req.params;
+        if (!id) throw new Error("Lease id is required");
+
+        req.body = _._form(req.body);
+
+        delete req.body._id;
+        delete req.body.organization;
+
+        const lease = await Model._findOne(_lease, { _id: id, organization: req.masterAuth });
+        if (!lease) throw new Error("Lease not found");
+
+        const updated = await _lease.findOneAndUpdate(
+            { _id: id, organization: req.masterAuth },
+            { $set: req.body },
+            { new: true, runValidators: true }
+        ); 
+
+        return _.res(res, updated, 200);
+    } catch (error) {
+        return _.res(res, error.message || "default", 400);
+    }
+};
+
+exports.editReplacementLease = async (req, res) => {
+    try {
+        const { id } = req.params;
+        if (!id) throw new Error("Replacement lease id is required");
+
+        req.body = _._form(req.body);
+
+        delete req.body._id;
+        delete req.body.organization;
+
+        const replacement = await Model._findOne(_replacementLease, { _id: id, organization: req.masterAuth });
+        if (!replacement) throw new Error("Replacement lease not found");
+
+        if (req.body.lease) {
+            const lease = await Model._findOne(_lease, { _id: req.body.lease, organization: req.masterAuth });
+            if (!lease) throw new Error("Lease not found");
+        }
+
+        const updated = await _replacementLease.findOneAndUpdate(
+            { _id: id, organization: req.masterAuth },
+            { $set: req.body },
+            { new: true, runValidators: true }
+        );
+
+        return _.res(res, updated, 200);
+    } catch (error) {
+        return _.res(res, error.message || "default", 400);
+    }
+};

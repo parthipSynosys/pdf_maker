@@ -1,0 +1,5 @@
+Queries
+
+Replacement  : should the value be overwritten or ?? 
+Lease : same vehicle multiple time replacement will they handle manually ?? 
+store location : actually means vehicle returning to right ?? but why this field appear in create lease form   

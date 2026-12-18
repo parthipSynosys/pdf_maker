@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quotation {{ref}}</title>
+<style>{{css}}</style>
+</head>
+<body>
+
+{{!-- 1. COVER (full bleed; header/footer are NOT added to this page) --}}
+<section class="cover" style="background-image:url('{{img.cover}}')">
+  <div class="cover-patch"></div>
+  <div class="cover-title{{#if longTitle}} long{{/if}}{{#if fixedTitle}} fixed{{/if}}{{#if securepath}} heavy{{/if}}">
+    {{#each titleLines}}<div class="line line-{{@index}}">{{this}}</div>{{/each}}
+  </div>
+  <table class="cover-details">
+    <tr><th>Reference No:</th><td>{{ref}}</td></tr>
+    <tr><th>Date:</th><td>{{dateText}}</td></tr>
+    <tr><th>To:</th><td>{{clientName}}</td></tr>
+    <tr><th>Attn:</th><td>{{attn}}</td></tr>
+    <tr><th>Prepared by:</th><td>{{preparedBy}}</td></tr>
+  </table>
+</section>
+
+{{!-- 2. LETTER + PRICE TABLE + NOTES --}}
+<section class="body-page letter">
+  <p class="greeting">{{greeting}}</p>
+  <p class="intro">{{md intro}}</p>
+
+  <table class="price{{#if wideSn}} wide-sn{{/if}}">
+    <colgroup>
+      <col class="c-sn"><col class="c-desc"><col class="c-qty"><col class="c-unit"><col class="c-total">
+    </colgroup>
+    <thead>
+      <tr>
+        <th class="sn">{{snHeader}}</th>
+        <th class="desc">Description</th>
+        <th class="num-c">MOQ</th>
+        <th class="num-c">Unit cost (AED)</th>
+        <th class="num-c">Total in (AED)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each rows}}
+      <tr class="item{{#if tint}} tint{{/if}}">
+        <td class="sn">{{sn}}</td>
+        <td class="desc">{{md description}}</td>
+        <td class="qty">{{qty qty}}</td>
+        <td class="unit">{{money unitFils}}</td>
+        <td class="total">{{money totalFils}}</td>
+      </tr>
+      {{/each}}
+      <tr class="sum first-sum"><td></td><td colspan="3">Subtotal</td><td class="total">{{money subtotalFils}}</td></tr>
+      <tr class="sum"><td></td><td colspan="3">VAT 5%</td><td class="total">{{money vatFils}}</td></tr>
+      <tr class="sum"><td></td><td colspan="3">Total with VAT</td><td class="total">{{money totalFils}}</td></tr>
+    </tbody>
+  </table>
+
+  {{#if noteLabel}}
+  {{!-- SecurePath, ASATEEL without software: one "Note:" line --}}
+  <div class="notes single">
+    <p><strong>{{noteLabel}}</strong> {{md notes.[0]}}</p>
+  </div>
+  {{else}}
+  <div class="notes">
+    <p class="notes-title">NOTE:</p>
+    <ol type="a">
+      {{#each notes}}<li>{{md this}}</li>{{/each}}
+    </ol>
+  </div>
+  {{/if}}
+</section>
+
+{{!-- 3. SOFTWARE SPECIFICATIONS (not SecurePath; ASATEEL only with LOCATOR Lite software) --}}
+{{#if showSoftware}}
+<section class="body-page">
+  <h2>{{softwareTitle}}</h2>
+  {{#if isPro}}
+  <ul class="checks tight">
+    {{#each softwarePro}}<li><strong>{{name}}</strong>: {{desc}}</li>{{/each}}
+  </ul>
+  {{else}}
+  <ul class="checks airy">
+    {{#each softwareLite}}<li>{{this}}</li>{{/each}}
+  </ul>
+  {{/if}}
+</section>
+{{/if}}
+
+{{!-- 4. HARDWARE SPECIFICATION (one section per model used) --}}
+<section class="body-page">
+  {{#each hardwareSections}}
+  <div class="hw-section">
+    <h2>Hardware specification ({{model}}):</h2>
+    <ul class="checks airy">
+      {{#each specs}}<li>{{this}}</li>{{/each}}
+    </ul>
+  </div>
+  {{/each}}
+</section>
+
+{{!-- 5. TERMS AND CONDITIONS + ACCEPTANCE (SecurePath: own rows and bullets, "thank you" line, no acceptance) --}}
+<section class="body-page terms{{#if securepath}} terms-securepath{{/if}}">
+  <h2>{{termsView.title}}</h2>
+  <table class="terms-table">
+    {{#each termsRows}}
+    <tr><th>{{label}}</th><td>{{md value}}</td></tr>
+    {{/each}}
+  </table>
+
+  {{#if securepath}}
+  <ul class="arrows">
+    {{#each termsView.bullets}}<li>{{this}}</li>{{/each}}
+  </ul>
+
+  <p class="closing">{{termsView.closing}}</p>
+  <p class="thank-you">{{termsView.thankYou}}</p>
+  {{else}}
+  <ul class="checks tight">
+    {{#each termsView.bullets}}<li>{{this}}</li>{{/each}}
+  </ul>
+
+  <p class="closing">{{termsView.closing}}</p>
+  <hr class="sign-rule">
+
+  <div class="acceptance">
+    <h2>{{terms.acceptanceTitle}}</h2>
+    <p>{{terms.acceptanceText}}</p>
+    <div class="sign-row"><span>For the Customer:</span><span>For Synosys Technologies LLC</span></div>
+    <p class="sign-fields">Name and Signature:<br>Date:</p>
+  </div>
+  {{/if}}
+</section>
+
+{{!-- 6. RENTAL TERMS (Rental only) --}}
+{{#if rental}}
+<section class="body-page rental-terms">
+  <h2 class="center">{{rentalTerms.title}}</h2>
+  <p>{{rentalTerms.intro}}</p>
+  {{#each rentalTerms.sections}}
+  <h3>{{heading}}</h3>
+  {{#each paragraphs}}<p>{{md this}}</p>{{/each}}
+  {{/each}}
+  <div class="sign-row spaced"><span>For the Customer:</span><span>For Synosys Technologies LLC</span></div>
+  <p class="sign-fields">Name and Signature:<br>Date:</p>
+</section>
+{{/if}}
+
+{{!-- 7. BENEFITS (not SecurePath) --}}
+{{#if showBenefits}}
+<section class="body-page benefits">
+  <h2 class="center">Benefits of GPS Tracking System</h2>
+
+  <div class="benefit">
+    <div class="b-text">
+      <h4>Improve Customer Service:</h4>
+      <p>According to The Aberdeen Group’s study on the effect of <u>GPS tracking</u>, GPS <u>fleet tracking benefits</u> have been measured with tangible data. When companies implemented a fleet tracking system, they often realize a <span class="hl">23% increase in the total number of service calls</span> completed per day per technician, an average of a <span class="hl">46% increase</span> in the percentage of time that service technicians arrive within the promised response time, and a <span class="hl">16.4% increase in service revenues</span> because of improvement in customer service alone.</p>
+    </div>
+    <img class="b-img service" src="{{img.benefitService}}" alt="">
+  </div>
+
+  <div class="benefit reverse">
+    <img class="b-img fuel" src="{{img.benefitFuel}}" alt="">
+    <div class="b-text">
+      <h4>Reduce Fuel Costs:</h4>
+      <p>The Aberdeen Group recently concluded that GPS vehicle tracking systems have helped companies <span class="hl">reduce fuel costs by 13.2% on average</span>. LOCATOR helps keep vehicle fuel costs low by reducing excessive vehicle idling and speeding, improving the routing of vehicles, and eliminating side jobs.</p>
+    </div>
+  </div>
+
+  <div class="benefit">
+    <div class="b-text">
+      <h4>Reduce Labor Costs:</h4>
+      <p>Fleet vehicle tracking can also help you reduce your labor costs significantly. A study by Motorola recently concluded that companies save an average of <span class="hl">$5,484 per employee per year</span> by utilizing GPS technology.</p>
+    </div>
+    <img class="b-img cost" src="{{img.benefitCost}}" alt="">
+  </div>
+
+  <div class="benefit reverse">
+    <img class="b-img supervision" src="{{img.benefitSupervision}}" alt="">
+    <div class="b-text">
+      <h4>Improve Supervision and Safety:</h4>
+      <p>LOCATOR gives you instant access to the location and status of your fleet vehicles and other mobile assets, helping you improve vehicle maintenance, fleet supervision, inventory management, and employee accountability. We also monitor unsafe driving and help improve the safety and security of your vehicles and drivers.</p>
+    </div>
+  </div>
+
+  <div class="benefit">
+    <div class="b-text">
+      <h4>Increase Revenue:</h4>
+      <p>GPS vehicle tracking allows companies to add more jobs to each work day. Companies see a <span class="hl">25% increase in work orders</span> completed after implementing GPS tracking systems.</p>
+    </div>
+    <img class="b-img revenue" src="{{img.benefitRevenue}}" alt="">
+  </div>
+</section>
+{{/if}}
+
+{{!-- 8. HOW LOCATOR MAKES A DIFFERENCE (SecurePath: the classic text) --}}
+<section class="body-page difference{{#if securepath}} difference-classic{{/if}}">
+  <h2 class="center">{{differenceTitle}}</h2>
+  <ul class="checks tight">
+    {{#each difference}}<li{{#if boldItalic}} class="bold-italic"{{/if}}>{{text}}</li>{{/each}}
+  </ul>
+</section>
+
+{{!-- 9. OUR CLIENTELE is appended as the last page by pdf.js (SecurePath: its own clientele sheet) --}}
+</body>
+</html>

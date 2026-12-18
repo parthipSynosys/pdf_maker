@@ -1,0 +1,1329 @@
+[
+  {
+    "timestamp": "2026-12-16T05:07:29.782Z",
+    "ref": "PA_4764/12/2026",
+    "serial": 4764,
+    "fileName": "parthipk_anish-PA_4764-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "parthipk anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 2,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 2,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 720,
+      "renewalPrice": 720,
+      "addons": [],
+      "initials": "PA",
+      "region": "kannur",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 2,
+        "unitPrice": 300,
+        "total": 600,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 2,
+        "unitPrice": 720,
+        "total": 1440,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 2040,
+      "vat": 102,
+      "total": 2142,
+      "renewalPerYear": 1440
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T05:22:58.967Z",
+    "ref": "P_4765/12/2026",
+    "serial": 4765,
+    "fileName": "parthip-P_4765-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "parthip",
+      "contactTitle": "Mr.",
+      "contactName": "parthip kn",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [],
+      "initials": "P",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 660,
+      "vat": 33,
+      "total": 693,
+      "renewalPerYear": 360
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T05:23:45.790Z",
+    "ref": "P_4766/12/2026",
+    "serial": 4766,
+    "fileName": "parthip-P_4766-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "parthip",
+      "contactTitle": "Mr.",
+      "contactName": "parthip kn",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [
+        {
+          "itemId": "ibutton-pair",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 55,
+          "recurring": false
+        },
+        {
+          "itemId": "ibutton-key",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 25,
+          "recurring": false
+        }
+      ],
+      "initials": "P",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      },
+      {
+        "sn": 3,
+        "kind": "addon",
+        "description": "Driver identification key and reader (iButton pair)",
+        "qty": 1,
+        "unitPrice": 55,
+        "total": 55,
+        "recurring": false
+      },
+      {
+        "sn": 4,
+        "kind": "addon",
+        "description": "Additional driver key (iButton)",
+        "qty": 1,
+        "unitPrice": 25,
+        "total": 25,
+        "recurring": false
+      }
+    ],
+    "totals": {
+      "subtotal": 740,
+      "vat": 37,
+      "total": 777,
+      "renewalPerYear": 360
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T05:33:15.681Z",
+    "ref": "P_4767/12/2026",
+    "serial": 4767,
+    "fileName": "parthip-P_4767-12-2026.pdf",
+    "packageName": "Rental (Locator Pro)",
+    "fields": {
+      "packageId": "rental",
+      "clientName": "parthip",
+      "contactTitle": "Mr.",
+      "contactName": "parthip kn",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 0
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 480,
+      "addons": [
+        {
+          "itemId": "ibutton-pair",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 55,
+          "recurring": false
+        },
+        {
+          "itemId": "ibutton-key",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 25,
+          "recurring": false
+        }
+      ],
+      "initials": "P",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "subscription",
+        "description": "Annual Subscription – Device (rental) & LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      },
+      {
+        "sn": 2,
+        "kind": "addon",
+        "description": "Driver identification key and reader (iButton pair)",
+        "qty": 1,
+        "unitPrice": 55,
+        "total": 55,
+        "recurring": false
+      },
+      {
+        "sn": 3,
+        "kind": "addon",
+        "description": "Additional driver key (iButton)",
+        "qty": 1,
+        "unitPrice": 25,
+        "total": 25,
+        "recurring": false
+      }
+    ],
+    "totals": {
+      "subtotal": 440,
+      "vat": 22,
+      "total": 462,
+      "renewalPerYear": 480
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T05:33:43.502Z",
+    "ref": "P_4768/12/2026",
+    "serial": 4768,
+    "fileName": "parthip-P_4768-12-2026.pdf",
+    "packageName": "Rental (Locator Pro)",
+    "fields": {
+      "packageId": "rental",
+      "clientName": "parthip",
+      "contactTitle": "Mr.",
+      "contactName": "parthip kn",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 0
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 480,
+      "addons": [],
+      "initials": "P",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "subscription",
+        "description": "Annual Subscription – Device (rental) & LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 360,
+      "vat": 18,
+      "total": 378,
+      "renewalPerYear": 480
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:22:10.927Z",
+    "ref": "X_4769/12/2026",
+    "serial": 4769,
+    "fileName": "x-X_4769-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "x",
+      "contactTitle": "Mr.",
+      "contactName": "zxc",
+      "preparedBy": "zxvxzvzxv",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [],
+      "initials": "X",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 660,
+      "vat": 33,
+      "total": 693,
+      "renewalPerYear": 360
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:24:51.958Z",
+    "ref": "X_4770/12/2026",
+    "serial": 4770,
+    "fileName": "x-X_4770-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "x",
+      "contactTitle": "Mr.",
+      "contactName": "zxc",
+      "preparedBy": "zxvxzvzxv",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [
+        {
+          "itemId": "dashcam-installation",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        },
+        {
+          "itemId": "memory-card",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 220,
+          "recurring": false
+        },
+        {
+          "itemId": "dashcam-subscription",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        },
+        {
+          "itemId": "dashcam-installation",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        }
+      ],
+      "initials": "X",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      },
+      {
+        "sn": 3,
+        "kind": "addon",
+        "description": "Dashcam installation and configuration",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": false
+      },
+      {
+        "sn": 4,
+        "kind": "addon",
+        "description": "Data storage card, 512 GB (memory card)",
+        "qty": 1,
+        "unitPrice": 220,
+        "total": 220,
+        "recurring": false
+      },
+      {
+        "sn": 5,
+        "kind": "addon",
+        "description": "Dashcam yearly subscription: platform, cloud charges, live streaming",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": true
+      },
+      {
+        "sn": 6,
+        "kind": "addon",
+        "description": "Dashcam installation and configuration",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": false
+      }
+    ],
+    "totals": {
+      "subtotal": 1330,
+      "vat": 66.5,
+      "total": 1396.5,
+      "renewalPerYear": 510
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:26:00.627Z",
+    "ref": "X_4771/12/2026",
+    "serial": 4771,
+    "fileName": "x-X_4771-12-2026.pdf",
+    "packageName": "Rental (Locator Pro)",
+    "fields": {
+      "packageId": "rental",
+      "clientName": "x",
+      "contactTitle": "Mr.",
+      "contactName": "zxc",
+      "preparedBy": "zxvxzvzxv",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 0
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 480,
+      "addons": [],
+      "initials": "X",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "subscription",
+        "description": "Annual Subscription – Device (rental) & LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 360,
+      "vat": 18,
+      "total": 378,
+      "renewalPerYear": 480
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:28:01.850Z",
+    "ref": "PKA_4772/12/2026",
+    "serial": 4772,
+    "fileName": "parthi_k_anish-PKA_4772-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "parthi k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [],
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 660,
+      "vat": 33,
+      "total": 693,
+      "renewalPerYear": 360
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:29:15.757Z",
+    "ref": "PKA_4773/12/2026",
+    "serial": 4773,
+    "fileName": "parthi_k_anish-PKA_4773-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "parthi k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [
+        {
+          "itemId": "dashcam-installation",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        },
+        {
+          "itemId": "dashcam-subscription",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        },
+        {
+          "itemId": "dashcam-installation",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        }
+      ],
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      },
+      {
+        "sn": 3,
+        "kind": "addon",
+        "description": "Dashcam installation and configuration",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": false
+      },
+      {
+        "sn": 4,
+        "kind": "addon",
+        "description": "Dashcam yearly subscription: platform, cloud charges, live streaming",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": true
+      },
+      {
+        "sn": 5,
+        "kind": "addon",
+        "description": "Dashcam installation and configuration",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": false
+      }
+    ],
+    "totals": {
+      "subtotal": 1110,
+      "vat": 55.5,
+      "total": 1165.5,
+      "renewalPerYear": 510
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:30:28.254Z",
+    "ref": "PKA_4774/12/2026",
+    "serial": 4774,
+    "fileName": "parthi_k_anish-PKA_4774-12-2026.pdf",
+    "packageName": "Rental (Locator Pro)",
+    "fields": {
+      "packageId": "rental",
+      "clientName": "parthi k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 0
+        }
+      ],
+      "swPrice": 0,
+      "renewalPrice": 0,
+      "addons": [],
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "subscription",
+        "description": "Annual Subscription – Device (rental) & LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 0,
+        "total": 0,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 0,
+      "vat": 0,
+      "total": 0,
+      "renewalPerYear": 0
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:32:46.602Z",
+    "ref": "PKA_4775/12/2026",
+    "serial": 4775,
+    "fileName": "parthi_k_anish-PKA_4775-12-2026.pdf",
+    "packageName": "Locator Lite",
+    "fields": {
+      "packageId": "lite",
+      "clientName": "parthi k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 270
+        }
+      ],
+      "swPrice": 320,
+      "renewalPrice": 320,
+      "addons": [],
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 270,
+        "total": 270,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Lite",
+        "qty": 1,
+        "unitPrice": 320,
+        "total": 320,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 590,
+      "vat": 29.5,
+      "total": 619.5,
+      "renewalPerYear": 320
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:33:26.038Z",
+    "ref": "PKA_4776/12/2026",
+    "serial": 4776,
+    "fileName": "parthi_k_anish-PKA_4776-12-2026.pdf",
+    "packageName": "ASATEEL + Locator Lite",
+    "fields": {
+      "packageId": "asateel",
+      "clientName": "parthi k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ],
+      "swPrice": 140,
+      "renewalPrice": 140,
+      "addons": [],
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 500,
+        "total": 500,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Lite",
+        "qty": 1,
+        "unitPrice": 140,
+        "total": 140,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 640,
+      "vat": 32,
+      "total": 672,
+      "renewalPerYear": 440
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T07:33:32.909Z",
+    "ref": "PKA_4777/12/2026",
+    "serial": 4777,
+    "fileName": "parthi_k_anish-PKA_4777-12-2026.pdf",
+    "packageName": "ASATEEL + Locator Lite",
+    "fields": {
+      "packageId": "asateel",
+      "clientName": "parthi k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "ajmal",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ],
+      "swPrice": 140,
+      "renewalPrice": 140,
+      "addons": [],
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 500,
+        "total": 500,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Lite",
+        "qty": 1,
+        "unitPrice": 140,
+        "total": 140,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 640,
+      "vat": 32,
+      "total": 672,
+      "renewalPerYear": 440
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-16T08:54:27.353Z",
+    "ref": "K_4778/12/2026",
+    "serial": 4778,
+    "fileName": "kk-K_4778-12-2026.pdf",
+    "packageName": "SecurePath Premium",
+    "fields": {
+      "packageId": "securepath",
+      "clientName": "kk",
+      "contactTitle": "Mr.",
+      "contactName": "jkkj",
+      "preparedBy": "jkkj",
+      "date": "2026-12-16",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC150",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 390,
+      "renewalPrice": 390,
+      "addons": [],
+      "includeSoftware": false,
+      "initials": "K",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC150",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Yearly subscription – SecurePath Premium",
+        "qty": 1,
+        "unitPrice": 390,
+        "total": 390,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 690,
+      "vat": 34.5,
+      "total": 724.5,
+      "renewalPerYear": 390
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-18T12:40:55.436Z",
+    "ref": "PKA_4779/12/2026",
+    "serial": 4779,
+    "fileName": "parhtip_k_anish-PKA_4779-12-2026.pdf",
+    "packageName": "Locator Pro",
+    "fields": {
+      "packageId": "pro",
+      "clientName": "parhtip k anish",
+      "contactTitle": "Mr.",
+      "contactName": "parthip",
+      "preparedBy": "shibu",
+      "date": "2026-12-18",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 360,
+      "renewalPrice": 360,
+      "addons": [],
+      "includeSoftware": false,
+      "initials": "PKA",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Pro",
+        "qty": 1,
+        "unitPrice": 360,
+        "total": 360,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 660,
+      "vat": 33,
+      "total": 693,
+      "renewalPerYear": 360
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-18T12:45:30.558Z",
+    "ref": "B_4780/12/2026",
+    "serial": 4780,
+    "fileName": "bncgcnngc-B_4780-12-2026.pdf",
+    "packageName": "SecurePath Premium",
+    "fields": {
+      "packageId": "securepath",
+      "clientName": "bncgcnngc",
+      "contactTitle": "Mr.",
+      "contactName": "nvvngnvh",
+      "preparedBy": "mhvjh",
+      "date": "2026-12-18",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC150",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ],
+      "swPrice": 390,
+      "renewalPrice": 390,
+      "addons": [],
+      "includeSoftware": false,
+      "initials": "B",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC150",
+        "qty": 1,
+        "unitPrice": 300,
+        "total": 300,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Yearly subscription – SecurePath Premium",
+        "qty": 1,
+        "unitPrice": 390,
+        "total": 390,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 690,
+      "vat": 34.5,
+      "total": 724.5,
+      "renewalPerYear": 390
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-18T12:52:17.257Z",
+    "ref": "B_4781/12/2026",
+    "serial": 4781,
+    "fileName": "bncgcnngc-B_4781-12-2026.pdf",
+    "packageName": "ASATEEL",
+    "fields": {
+      "packageId": "asateel",
+      "clientName": "bncgcnngc",
+      "contactTitle": "Mr.",
+      "contactName": "nvvngnvh",
+      "preparedBy": "mhvjh",
+      "date": "2026-12-18",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ],
+      "swPrice": 140,
+      "renewalPrice": 140,
+      "addons": [
+        {
+          "itemId": "dashcam-installation",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        },
+        {
+          "itemId": "dashcam-subscription",
+          "description": "",
+          "qty": 1,
+          "unitPrice": 150,
+          "recurring": false
+        }
+      ],
+      "includeSoftware": false,
+      "asateelRenewal": 300,
+      "initials": "B",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 500,
+        "total": 500,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "addon",
+        "description": "Dashcam installation and configuration",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": false
+      },
+      {
+        "sn": 3,
+        "kind": "addon",
+        "description": "Dashcam yearly subscription: platform, cloud charges, live streaming",
+        "qty": 1,
+        "unitPrice": 150,
+        "total": 150,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 800,
+      "vat": 40,
+      "total": 840,
+      "renewalPerYear": 450
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-18T12:53:07.125Z",
+    "ref": "B_4782/12/2026",
+    "serial": 4782,
+    "fileName": "bncgcnngc-B_4782-12-2026.pdf",
+    "packageName": "ASATEEL",
+    "fields": {
+      "packageId": "asateel",
+      "clientName": "bncgcnngc",
+      "contactTitle": "Mr.",
+      "contactName": "nvvngnvh",
+      "preparedBy": "mhvjh",
+      "date": "2026-12-18",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ],
+      "swPrice": 140,
+      "renewalPrice": 140,
+      "addons": [],
+      "includeSoftware": false,
+      "asateelRenewal": 300,
+      "initials": "B",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 500,
+        "total": 500,
+        "recurring": false
+      }
+    ],
+    "totals": {
+      "subtotal": 500,
+      "vat": 25,
+      "total": 525,
+      "renewalPerYear": 300
+    },
+    "warningsAccepted": []
+  },
+  {
+    "timestamp": "2026-12-18T12:54:16.434Z",
+    "ref": "B_4783/12/2026",
+    "serial": 4783,
+    "fileName": "bncgcnngc-B_4783-12-2026.pdf",
+    "packageName": "Locator Lite",
+    "fields": {
+      "packageId": "lite",
+      "clientName": "bncgcnngc",
+      "contactTitle": "Mr.",
+      "contactName": "nvvngnvh",
+      "preparedBy": "mhvjh",
+      "date": "2026-12-18",
+      "vehicles": 1,
+      "devices": [
+        {
+          "model": "FMC130",
+          "qty": 1,
+          "unitPrice": 270
+        }
+      ],
+      "swPrice": 320,
+      "renewalPrice": 320,
+      "addons": [],
+      "includeSoftware": false,
+      "initials": "B",
+      "region": "",
+      "source": "",
+      "contactNumber": "",
+      "contactEmail": ""
+    },
+    "rows": [
+      {
+        "sn": 1,
+        "kind": "device",
+        "description": "GPS Tracking Device – FMC130",
+        "qty": 1,
+        "unitPrice": 270,
+        "total": 270,
+        "recurring": false
+      },
+      {
+        "sn": 2,
+        "kind": "subscription",
+        "description": "Annual Subscription – LOCATOR Lite",
+        "qty": 1,
+        "unitPrice": 320,
+        "total": 320,
+        "recurring": true
+      }
+    ],
+    "totals": {
+      "subtotal": 590,
+      "vat": 29.5,
+      "total": 619.5,
+      "renewalPerYear": 320
+    },
+    "warningsAccepted": []
+  }
+]

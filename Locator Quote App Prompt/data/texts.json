@@ -1,0 +1,200 @@
+{
+  "_comment": "Fixed text printed in the PDF. **text** = bold, \\n = line break. {placeholders} are filled in by the app.",
+
+  "coverTitle": {
+    "line1": "Proposal for",
+    "line2": "GPS Tracking System",
+    "dashcamSuffix": "& Dashcam",
+    "asateelLines": ["Proposal for", "GPS Tracking System with", "Asateel Certification"],
+    "securepathLines": ["Proposal for", "GPS Tracking System as per", "SECUREPATH (Premium)"]
+  },
+
+  "letter": {
+    "greetingNamed": "Dear {title} {contact},",
+    "greetingTeam": "Dear Team,",
+    "intro": "We are pleased to submit our best quotation for the Real-time Vehicle Tracking and Monitoring System to **M/S {client}** for {vehicles} vehicles, along with the terms and conditions outlined below:",
+    "introAsateel": "We are pleased to submit our quotation to **M/S {client}** for the supply and installation of **ASATEEL-approved On-Board Units (OBUs)** for **{vehicles} vehicles**, fully compliant with **ASATEEL regulations**, along with the terms and conditions outlined below:",
+    "introSecurepath": "We are more than happy in providing the best Quotation for the Real-time Vehicle Tracking and Monitoring System to **M/S {client} for {vehicles} Vehicles** with the terms and conditions as follows:"
+  },
+
+  "subscription": {
+    "pro": "**Annual Subscription – GPS Tracking Solution [LOCATOR Pro]**\n\n* Access to Premium GPS Tracking Software **[LOCATOR Pro]**\n* User account access via Web, iOS, and Android applications for Administrators, and mobile application access (iOS and Android) for field staff.\n* Annual data connectivity charges for the Etisalat SIM card\n* Detailed Training at the Customer's premise",
+    "lite": "**Annual Subscription – GPS Tracking Solution [LOCATOR Lite]**\n\n* Access to Premium GPS Tracking Software **[LOCATOR Lite]**\n* User account access via Web, iOS, and Android applications for Administrators\n* Annual data connectivity charges for the Etisalat SIM card\n* Detailed Training at the Customer's premise",
+    "asateel": "**Annual Subscription – GPS Tracking Solution [LOCATOR Lite]**\n\n* Access to GPS Tracking Software **[LOCATOR Lite]**\n* User account access via Web, iOS, and Android applications for Administrators\n* Annual data connectivity charges for the Etisalat SIM card\n* Detailed Training at the Customer's premise",
+    "rental": "**Annual Subscription – GPS Tracking Device [ Rental basis ] & Software Access [LOCATOR Pro]**\n\n{deviceBullets}\n* Access to Premium GPS Tracking Software **[LOCATOR Pro]**\n* User account access via Web, iOS, and Android applications for Administrators, and mobile application access (iOS and Android) for field staff.\n* Annual data connectivity charges for the Etisalat SIM card\n* Detailed Training at the Customer's premise",
+    "securepath": "Yearly subscription charges for Data Sim Card, Issuing Certificate of Installation and Activation of SecurePath Premium Services.",
+    "monthlyLine": "(AED {monthly}/month × 12 months)"
+  },
+
+  "notes": {
+    "renewal": "Annual Subscription charges from Second year onwards will be AED{renewal} (plus VAT) per vehicle per year.",
+    "asateelRenewal": "Renewal charges of ASATEEL from Second year onwards will be AED {asateelRenewal} + VAT per vehicle per year.",
+    "asateelLocatorRenewal": "Renewal charges of LOCATOR from Second year onwards will be AED {renewal} + VAT per vehicle per year.",
+    "asateelOnlyRenewal": "ASATEEL Renewal charges from Second year onwards will be AED{asateelRenewal} (plus VAT) per vehicle per year.",
+    "securepathRenewal": "Renewal charges from Second Year onwards will be AED{renewal} per vehicle per year.",
+    "dashcamStorage": "Storage capacity: each 1080P camera uses about 600 MB/hour. With front and cabin cameras recording together, a 512 GB card holds about 426 hours of continuous recording. The SIM card for live streaming must be provided by the customer. Live streaming platform charges of AED 150 per year apply."
+  },
+
+  "softwarePro": {
+    "title": "Software Specifications – LOCATOR Pro",
+    "items": [
+      ["Real-Time Monitoring", "Displays live vehicle location, speed, and engine status."],
+      ["Engine Status Log", "Captures exact times when the engine is switched ON and OFF."],
+      ["Journey Summary", "Records total distance traveled by each vehicle."],
+      ["Digital Mapping", "Provides live traffic updates, satellite imagery, and Google Street View."],
+      ["History Playback", "Replays vehicle movements for any date, including route, speed, trip duration, and parking times."],
+      ["Task Manager", "Enables task creation and real-time updates by field staff via the mobile app."],
+      ["Route Optimizer", "Enhances operational efficiency by optimizing travel routes and reducing fuel costs."],
+      ["Expense Manager", "Allows field staff to upload daily expenses, with administrative approval via web portal."],
+      ["Fleet Manager", "Tracks vehicle expenses and provides maintenance and document expiry reminders."],
+      ["Inspection Module", "Facilitates vehicle inspections with photo uploads and generates detailed reports."],
+      ["Toll Module", "Monitors toll usage, such as Salik, after credential configuration."],
+      ["Reporting Tools", "Offers comprehensive reports on speed, parking, distance traveled, and vehicle idling."],
+      ["Direction Search", "Provides the shortest route options within the map interface."],
+      ["Trip Analytics", "Records trips, durations, and kilometers traveled with playback functionality."],
+      ["Geo-Fencing", "Supports customizable area plotting for enhanced vehicle monitoring."],
+      ["Alert Notifications", "Sends alerts via email or within the application."],
+      ["Sound Alerts", "Audible alerts for overspeeding, impacts, engine events, border crossings, excessive idling, and after-hours usage."],
+      ["Arabic Language Support", "Interface available in Arabic."],
+      ["Route Creation & Matching", "Create routes and compare with historical travel data."],
+      ["Fuel Consumption Reports", "Automated reporting based on vehicle category."],
+      ["Report Scheduler", "Automatically emails selected reports on a scheduled basis."],
+      ["Custom POI Management", "Allows creation and management of customized Points of Interest."],
+      ["Green Driving Behaviour Reporting", "Analyzes driver behavior to promote eco-friendly and safe driving."]
+    ]
+  },
+
+  "softwareLite": {
+    "title": "Software Specifications – LOCATOR Lite",
+    "items": [
+      "Real time location of the vehicle with the Vehicle speed, Engine status.",
+      "Time when Engine is switched ON/OFF.",
+      "Total journey by the particular vehicle.",
+      "Status of the GPS sensor/GSM Sensor.",
+      "Digital Map with Live Traffic, satellite and google street view wherever it is applicable.",
+      "History play back of the vehicles for any particular date and time with the vehicle",
+      "Details such as Route, Speed, and Journey travelled, Trip duration, Parking time etc.",
+      "Speed report, Parking report, Distance report for any particular date and time.",
+      "Vehicle Idling Report with Location and time spent on that location.",
+      "Direction search feature in the map for the shortest path.",
+      "Number of distance (trip) traveled, time taken for the trips, number of kilometers travelled with complete Play-back feature.",
+      "Geo fencing capability with different area plotting.",
+      "Alarm via SMS, Mail or from the application.",
+      "Beep sound alert capability in the software for over speeding, impact, border crossing, Engine ON/OFF etc",
+      "Arabic language support.",
+      "Vehicle Maintenance Module and remainder module.",
+      "Creating Routes and can be matched with History travelled by fleets.",
+      "Automated Fuel Consumption report as per the Vehicle Category.",
+      "Report scheduler to push the selected report by mail on every schedule.",
+      "Able to make customized POI list in the Software.",
+      "Green Driving Behaviour Report (Eco Driving)."
+    ]
+  },
+
+  "terms": {
+    "title": "Terms and Conditions:",
+    "deliveryTime": "Installation will be within Two days from the date of valid purchase order and initial payment.",
+    "paymentTerms": "For Hardware, Software and Installation:\n50% Upon Order; 50% After Installation and Training.\nYearly Subscription Charges: Advance payment required",
+    "paymentTermsRental": "Yearly Subscription Charges: Advance payment required",
+    "paymentOptions": "1- Cash payment\n2- Cheque (In the name of “Synosys Technologies LLC”)\n3- Bank Transfer",
+    "warranty": "Three Year free replacement guarantee for the device against any manufacturer defects.",
+    "customerSupport": "Synosys shall provide the support either Onsite or Remote as per the requirements for the smooth operation of the System.",
+    "validity": "Prices are valid for {days} days",
+    "modulesDevice": "Proposed tracker device {models}",
+    "modulesEngine": "Engine status detection.",
+    "bullets": [
+      "Free and unrestricted access must be provided for our installation engineers at the site.",
+      "The estimated installation time is approximately 30 minutes per vehicle.",
+      "Any modifications to the agreed specifications may result in a revision of the quoted prices."
+    ],
+    "bulletsAsateel": [
+      "Free and unrestricted access must be provided for our installation engineers at the site.",
+      "The estimated installation time is approximately 30 minutes per vehicle.",
+      "In the event that the approved OBU’s shall deem to be changed or upgraded in accordance to the requirement of the concerned UAE Government/Legal Entity, such hardware shall have to be replaced and additional cost will be applied, if any.",
+      "A NOC (No OBJECTION CERTIFICATE) for the device will not be provided during the warranty period.",
+      "The quoted prices are exclusive of any additional charges imposed by the concerned legal authorities. In case ITC shall impose additional fee, such levy will be under the responsibility of the Customer and will be added to the invoice value."
+    ],
+    "closing": "We trust that this offer meets your requirements and we look forward to receiving your valued purchase order. Should you have any queries or require further assistance, please do not hesitate to contact us at info@locator.ae.",
+    "acceptanceTitle": "Confirmation and Acceptance:",
+    "acceptanceText": "We hereby confirm and accept the prices, terms, and conditions as outlined in this quotation, and agree to proceed accordingly."
+  },
+
+  "termsSecurepath": {
+    "_comment": "SecurePath Premium only: no Hardware Modules row and no Confirmation and Acceptance block. Delivery Time, Payment Options and Customer Support are taken from \"terms\" above.",
+    "title": "Terms and Conditions:",
+    "paymentTerms": "100% advance payment",
+    "warranty": "One Year warranty for the device against any manufacturer defects.",
+    "validity": "Prices are valid for {days} days",
+    "bullets": [
+      "The installation duration will be around 30 minutes per vehicles.",
+      "In the event that the approved device shall deem to be changed or upgraded in accordance to the requirement of the concerned UAE Government/Legal Entity, such hardware shall have to be replaced and additional cost will be applied, if any.",
+      "The quoted prices are exclusive of any additional charges imposed by the concerned legal authorities. In case legal entity shall impose additional fee, such levy will be under the responsibility of the Customer and will be added to the invoice value."
+    ],
+    "closing": "We trust that - the offer is in line with your requirements and look forward to receiving your valued purchase order. In case of any query please feel free to contact us at info@locator.ae",
+    "thankYou": "THANK YOU FOR YOUR BUSINESS !!"
+  },
+
+  "rentalTerms": {
+    "title": "Rental Terms & Charges",
+    "intro": "This Rental Agreement includes the provision of GPS Tracking Devices and access to the associated tracking software. The rental charges cover hardware usage and software access. Additional charges shall apply under the following conditions:",
+    "sections": [
+      {
+        "heading": "Service Charges & Conditions:",
+        "paragraphs": [
+          "**Device Transfer:** Any removal and reinstallation of a GPS device from one vehicle to another shall incur a service fee of AED 100 per vehicle.",
+          "**Loss, Theft, or Physical Damage:** In the event of loss, theft, or physical damage to the GPS device, a replacement fee of AED 300 per unit shall be charged to the Customer."
+        ]
+      },
+      {
+        "heading": "Terms & Termination:",
+        "paragraphs": [
+          "This Agreement shall remain in effect for the rental term agreed upon by both Parties, subject to a minimum contract duration of two (2) years.",
+          "**Early Termination by Customer:** In the event the Customer terminates the Agreement before the end of the minimum contract period, the Customer shall be liable for exit charges and any applicable damages, as agreed upon by both Parties.",
+          "**Termination by Notice:** Either Party may terminate the Agreement by providing sixty (60) days’ written notice, subject to settlement of all dues and return of equipment.",
+          "**Device Return Upon Termination:** Upon termination of this Agreement, all GPS tracking devices remain the exclusive property of Synosys Technologies LLC. The Customer shall be solely responsible for arranging and ensuring the safe return of all devices to Synosys Technologies LLC within 14 days from the date of contract termination."
+        ]
+      }
+    ]
+  },
+
+  "difference": {
+    "title": "How the LOCATOR makes a difference to you?",
+    "items": [
+      { "text": "The only UAE company providing a wide range of tracking products for tracking Motorcycles to Trucks and everything in between (Cars, Delivery vans, Trailers, Fixed assets, Bus) and providing custom Fleet management solutions." },
+      { "text": "Specifically, designed tracker hardware devices for each category vehicles." },
+      { "text": "Our software is updated with all the latest features from the telematics industry such as Geo fencing, Engine immobilization, Speed reporting, Distance reporting, Trips made, 3D map, Total journey made for any particular time, Real time location, Real time tracking, history playback, Direction search, Dash Cam, Beep alarm, notification via -mail, and from application and so much more." },
+      { "text": "The Advanced Task Manager enables task creation and real-time updates by field staff via the mobile app.", "proOnly": true },
+      { "text": "Route Optimizer enhances operational efficiency by optimizing travel routes and reducing fuel costs.", "proOnly": true },
+      { "text": "Expense Manager allows field staff to upload daily expenses, with administrative approval via web portal.", "proOnly": true },
+      { "text": "Our specifically designed hardware devices (different for each segments) can be connect with ever increasing of external devices such as Fuel sensor, Camera, RFID reader, Temperature sensor, Engine immobilization, Engine - AC & Door status detection as per the custom requirements." },
+      { "text": "One of the few companies providing dedicated smart phone application for tracking the vehicles on the go from Android, iOS smart phones and Tablets and App for the Field Staff.", "liteText": "One of the few companies providing dedicated smart phone application for tracking the vehicles on the go from Android, iOS smart phones and Tablets." },
+      { "text": "Our hardware are certified with FCC, CE, IP66 (water proof for external mounting hardware) and RoHs compliant." },
+      { "text": "Software developed with the latest web platform." },
+      { "text": "Quick return on investment" },
+      { "text": "The only software to track the vehicles by On-demand, Time interval and by Distance interval." },
+      { "text": "All the reports can be exported to excel , pdf and can be printed." },
+      { "text": "Blended with a powerful team of experts in order to provide outstanding support and customer service to our clients both locally and globally." },
+      { "text": "Above all, these products offering at the best price in the market with least annual software licensing costing." }
+    ]
+  },
+
+  "differenceClassic": {
+    "_comment": "Older \"How the LOCATOR makes a difference\" text, used only by SecurePath Premium. boldItalic prints the item in bold italic.",
+    "title": "How the LOCATOR makes a difference to you?",
+    "items": [
+      { "text": "The only UAE company providing a wide range of tracking products for tracking Motorcycles to Trucks and everything in between (Cars, Delivery vans, Trailers, Fixed assets, Bus and Personal tracking) and providing custom Fleet management solutions." },
+      { "text": "Specifically designed tracker hardware devices for each category vehicles." },
+      { "text": "The only company providing the Arabic language support also in the software and its printable reports." },
+      { "text": "Our software is updated with all the latest features from the telematics industry such as Geo fencing, Engine immobilization, Speed reporting, Distance reporting, Trips made, 3D map, Total journey made for any particular time, Real time location, Real time tracing, power full history playback, Direction search, view camera output (optional), Beep alarm, alarm via SMS-mail, and from application and so much more." },
+      { "text": "Our specifically designed hardware devices (different for each segments) can be connect with ever increasing of external devices such as Fuel sensor, Camera, RFID reader, Temperature sensor, LCD, Two-way audio, Engine immobilization, Engine - AC & Door status detection as per the custom requirements." },
+      { "text": "One of the few companies providing dedicated smart phone application for tracking the vehicles on the go from Android, iOS smart phones and Tablets." },
+      { "text": "Our hardware are certified with FCC, CE, IP66 (water proof for external mounting hardware) and RoHs compliant." },
+      { "text": "Software developed with the latest web platform." },
+      { "text": "Quick return on investment" },
+      { "text": "The only software to track the vehicles by On-demand, Time interval and by Distance interval." },
+      { "text": "All the reports can be exported to excel and can be printed." },
+      { "text": "Blended with a powerful team of experts in order to provide outstanding support and customer service to our clients both locally and globally." },
+      { "text": "Above all, these products offering at the best price in the market with least annual software licensing costing.", "boldItalic": true }
+    ]
+  }
+}

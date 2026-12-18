@@ -1,0 +1,231 @@
+/* A4 quote layout. Header/footer images are drawn onto pages 2+ by pdf.js,
+   so the body page margins leave room for them:
+   header 210 × 53.8 mm, footer 210 × 31.5 mm. */
+
+@page { size: A4; margin: 50mm 20mm 28mm 20mm; }
+@page cover { margin: 0; }
+
+:root {
+  --blue: #1592e6;        /* section headings */
+  --border: #4f81bd;      /* table borders */
+  --head-bg: #8db3e2;     /* table header row */
+  --head-fg: #1f3864;
+  --tint: #dce6f1;        /* light-blue rows */
+  --text: #1a1a1a;
+  --hl: #1f3fe0;          /* highlighted figures on the benefits page */
+}
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0;
+  font-family: Tahoma, Verdana, "DejaVu Sans", Geneva, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  color: var(--text);
+}
+p { margin: 0 0 3mm; }
+strong { font-weight: bold; }
+
+h2 {
+  color: var(--blue);
+  font-size: 11.5pt;
+  font-weight: bold;
+  margin: 0 0 5mm;
+}
+h2.center { text-align: center; }
+
+.body-page { break-before: page; }
+
+/* ---------- cover ---------- */
+.cover {
+  page: cover;
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+/* hides the title printed in cover.png; the white band behind it is plain white */
+.cover-patch {
+  position: absolute;
+  left: 21%; top: 18.4%;
+  width: 58%; height: 10.8%;
+  background: #fff;
+}
+.cover-title {
+  position: absolute;
+  left: 8%; right: 8%;
+  top: 17.2%; height: 15%;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-weight: bold;
+  color: #404040;
+  font-size: 27pt;
+  line-height: 1.32;
+}
+.cover-title.long { font-size: 25pt; }
+.cover-title .line-2 { font-size: 19pt; line-height: 1.5; }
+
+.cover-details {
+  position: absolute;
+  left: 58.2%; top: 84.4%;
+  width: 37%;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 10pt;
+  font-weight: bold;
+  line-height: 1.2;
+}
+.cover-details th, .cover-details td { padding: 0 0 1px; text-align: left; vertical-align: top; }
+.cover-details th { width: 27mm; white-space: nowrap; padding-right: 2mm; }
+
+/* ---------- letter ---------- */
+.letter .greeting { margin: 0 0 4mm; }
+.letter .intro {
+  text-indent: 12mm;
+  text-align: justify;
+  line-height: 1.55;
+  margin-bottom: 6mm;
+}
+
+/* ---------- price table ---------- */
+table.price {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+  line-height: 1.3;
+  border: 1.5px solid var(--border);
+}
+table.price col.c-sn { width: 6%; }
+table.price col.c-desc { width: 55%; }
+table.price col.c-qty { width: 10%; }
+table.price col.c-unit { width: 14%; }
+table.price col.c-total { width: 15%; }
+
+table.price th, table.price td {
+  border: 1px solid var(--border);
+  padding: 1.6mm 1.6mm;
+  vertical-align: middle;
+}
+table.price thead { display: table-header-group; }
+table.price thead th {
+  background: var(--head-bg);
+  color: var(--head-fg);
+  font-weight: bold;
+  font-size: 10pt;
+  line-height: 1.15;
+}
+table.price thead th.desc { text-align: left; }
+table.price thead th.sn, table.price thead th.num-c { text-align: center; }
+table.price tr { break-inside: avoid; page-break-inside: avoid; }
+table.price td.sn, table.price td.qty, table.price td.unit { text-align: center; }
+table.price td.total { text-align: right; }
+table.price td.desc { text-align: left; }
+table.price tr.tint td { background: var(--tint); }
+table.price tr.sum td { background: var(--tint); font-weight: bold; padding-top: 1.2mm; padding-bottom: 1.2mm; }
+table.price tr.first-sum td { border-top: 1.5px solid var(--border); }
+
+/* ---------- notes ---------- */
+.notes { margin-top: 6mm; break-inside: avoid; }
+.notes-title { font-weight: bold; margin: 0 0 2mm; }
+.notes ol { margin: 0; padding-left: 12mm; }
+.notes li { margin-bottom: 1.5mm; padding-left: 1mm; }
+.notes li::marker { font-weight: bold; }
+
+/* ---------- check lists ---------- */
+ul.checks { list-style: none; margin: 0 0 4mm; padding: 0 0 0 6mm; }
+ul.checks li { position: relative; padding-left: 6mm; }
+ul.checks li::before {
+  content: "\2713";
+  position: absolute; left: 0; top: 0;
+  font-family: "Segoe UI Symbol", "DejaVu Sans", sans-serif;
+  font-size: 9pt;
+}
+ul.checks.tight li { margin-bottom: 0.4mm; line-height: 1.35; }
+ul.checks.airy li { margin-bottom: 0; line-height: 1.95; }
+
+.hw-section { break-inside: avoid; margin-bottom: 8mm; }
+
+/* ---------- terms ---------- */
+table.terms-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1.5px solid var(--border);
+  font-size: 9.8pt;
+  line-height: 1.3;
+  margin-bottom: 4mm;
+}
+table.terms-table th, table.terms-table td {
+  border: 1px solid var(--border);
+  padding: 1mm 2mm;
+  vertical-align: middle;
+  text-align: left;
+}
+table.terms-table th { width: 31%; font-weight: bold; color: #1f2d3d; }
+table.terms-table tr:nth-child(even) th, table.terms-table tr:nth-child(even) td { background: var(--tint); }
+.terms ul.checks { padding-left: 0; font-size: 10pt; }
+.terms .closing { margin: 3mm 0 4mm; }
+.sign-rule { border: 0; border-top: 1px solid #333; margin: 0 0 5mm; }
+.acceptance { break-inside: avoid; }
+.acceptance h2 { margin-bottom: 3mm; }
+.sign-row { display: flex; justify-content: space-between; margin: 5mm 0 5mm; }
+.sign-row.spaced { margin-top: 12mm; }
+.sign-fields { line-height: 1.5; }
+
+/* ---------- rental terms ---------- */
+.rental-terms { text-align: justify; line-height: 1.55; }
+.rental-terms h2.center { margin-top: 8mm; margin-bottom: 7mm; }
+.rental-terms h3 { color: var(--blue); font-size: 10.5pt; margin: 5mm 0 0.5mm; }
+.rental-terms p { margin-bottom: 4.5mm; }
+
+/* ---------- benefits ---------- */
+.benefits { font-size: 9.8pt; line-height: 1.42; }
+.benefits h2.center { margin: 0 0 4mm; }
+.benefit { display: flex; align-items: center; gap: 7mm; margin-bottom: 4mm; break-inside: avoid; }
+.benefit .b-text { flex: 1; }
+.benefit h4 { margin: 0 0 1.5mm; font-size: 10pt; color: #333; }
+.benefit p { margin: 0; }
+.benefit .hl { color: var(--hl); }
+.b-img { display: block; flex: none; }
+.b-img.service { width: 50mm; }
+.b-img.fuel { width: 42mm; }
+.b-img.cost { width: 62mm; }
+.b-img.supervision { width: 48mm; }
+.b-img.revenue { width: 38mm; }
+
+/* ---------- difference ---------- */
+.difference h2.center { margin: 12mm 0 6mm; }
+.difference ul.checks { font-size: 10pt; }
+
+/* ---------- ASATEEL / SecurePath additions ---------- */
+/* three equal title lines (no smaller suffix line) */
+.cover-title.fixed { font-size: 25pt; line-height: 1.4; }
+.cover-title.fixed .line-2 { font-size: inherit; line-height: inherit; }
+.cover-title.heavy { font-family: "Arial Black", "Arial Bold", Arial, sans-serif; font-size: 23pt; line-height: 1.3; }
+
+/* "SL No" header needs a wider first column */
+table.price.wide-sn col.c-sn { width: 8%; }
+table.price.wide-sn col.c-desc { width: 53%; }
+table.price.wide-sn thead th.sn { white-space: nowrap; }
+
+/* single "Note: …" line under the price table */
+.notes.single p { margin: 0; }
+
+/* SecurePath terms: arrow bullets, closing and a centred "thank you" line */
+ul.arrows { list-style: none; margin: 0 0 4mm; padding: 0 0 0 4mm; font-size: 10pt; }
+ul.arrows li { position: relative; padding-left: 7mm; margin-bottom: 3mm; line-height: 1.4; }
+ul.arrows li::before {
+  content: "\27A2";
+  position: absolute; left: 0; top: 0;
+  font-family: "Segoe UI Symbol", "DejaVu Sans", sans-serif;
+  font-size: 9.5pt;
+}
+.terms-securepath .closing { margin: 8mm 0 0; }
+.thank-you { text-align: center; font-weight: bold; font-style: italic; margin: 12mm 0 0; }
+
+.difference-classic ul.checks { text-align: justify; }
+.difference-classic ul.checks li { margin-bottom: 2.2mm; }
+.difference .bold-italic { font-weight: bold; font-style: italic; }

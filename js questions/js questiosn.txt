@@ -1,0 +1,198 @@
+Since you're practising JavaScript coding problems like LeetCode 30 Days of JavaScript, here is a structured list of JavaScript interview questions, starting from Easy and progressing to Medium and Hard.
+
+I'll focus on practical coding questions that improve your problem-solving skills.
+
+# JavaScript Coding Questions
+
+## 1. Basic JavaScript – Easy
+
+1. Reverse a String
+2. Check Whether a String Is a Palindrome
+3. Find the Largest Number in an Array
+4. Find the Smallest Number in an Array
+5. Find the Sum of All Array Elements
+6. Count Even and Odd Numbers
+7. Remove Duplicates from an Array
+8. Find the Second Largest Number
+9. Count the Occurrences of Each Character
+10. Find the Factorial of a Number
+11. Check Whether a Number Is Prime
+12. Generate a Fibonacci Series
+13. Find Missing Number in an Array
+14. Find Common Elements Between Two Arrays
+15. Find the Frequency of Each Element
+
+## 2. Array Methods – Easy to Medium
+
+1. Find Maximum Using `reduce()`
+2. Convert Array of Strings to Uppercase
+3. Filter Numbers Greater Than 10
+4. Flatten a Nested Array
+5. Remove Falsy Values from an Array
+6. Sort an Array Without Using `sort()`
+7. Merge Two Arrays Without Duplicates
+8. Find Intersection of Two Arrays
+9. Group Objects by Property
+10. Find the Difference Between Two Arrays
+11. Rotate an Array by K Positions
+12. Split an Array into Chunks
+13. Find Duplicate Elements
+14. Move All Zeros to the End
+15. Find the Most Frequent Element
+
+## 3. Strings – Easy to Medium
+
+1. Reverse Words in a Sentence
+2. Find the First Non-Repeating Character
+3. Check Whether Two Strings Are Anagrams
+4. Count Vowels and Consonants
+5. Find the Longest Word in a Sentence
+6. Remove All Spaces from a String
+7. Find Duplicate Characters
+8. Capitalize the First Letter of Every Word
+9. Find the Longest Substring Without Repeating Characters
+10. Compress a String
+
+## 4. Functions and Closures – Medium
+
+1. Create a Counter Using Closures
+2. Implement a Custom `map()`
+3. Implement a Custom `filter()`
+4. Implement a Custom `reduce()`
+5. Create a Once Function
+6. Implement Debounce
+7. Implement Throttle
+8. Implement Memoization
+9. Create a Function That Runs Only Once
+10. Implement Function Composition
+11. Implement Currying
+12. Create a Private Variable Using Closures
+
+## 5. Objects and JSON – Easy to Medium
+
+1. Deep Clone an Object
+2. Merge Two Objects
+3. Check Whether Two Objects Are Equal
+4. Convert Object into an Array
+5. Convert Array into an Object
+6. Find Object Keys and Values
+7. Remove a Property from an Object
+8. Group Array of Objects by Category
+9. Sort Objects by Age
+10. Implement Deep Object Flattening
+
+## 6. Promises and Async JavaScript – Medium
+
+1. Create a Promise
+2. Implement Promise Chaining
+3. Use `Promise.all()`
+4. Use `Promise.race()`
+5. Use `Promise.allSettled()`
+6. Implement Sleep Using Promise
+7. Implement Promise Timeout
+8. Execute Multiple API Calls in Parallel
+9. Retry a Failed API Request
+10. Implement Sequential Promise Execution
+
+## 7. JavaScript Advanced – Hard
+
+1. Implement Custom `Promise.all()`
+2. Implement Custom `Promise.race()`
+3. Implement Custom `bind()`
+4. Implement Custom `call()`
+5. Implement Custom `apply()`
+6. Build an Event Emitter
+7. Implement Deep Clone
+8. Create a Task Scheduler
+9. Implement an LRU Cache
+10. Build a Custom Set
+11. Implement a Custom Event Loop Example
+12. Implement a Rate Limiter
+
+# Practice tracker
+
+Your JavaScript progress
+
+0/29 completed
+
+Basic JavaScript
+
+Reverse a String
+
+Palindrome
+
+Largest Number
+
+Remove Duplicates
+
+Second Largest Number
+
+Missing Number
+
+Character Frequency
+
+Fibonacci
+
+Arrays
+
+Custom map()
+
+Custom filter()
+
+Custom reduce()
+
+Flatten Array
+
+Move Zeros to End
+
+Array Chunking
+
+Group By
+
+Array Rotation
+
+Functions
+
+Closure Counter
+
+Once Function
+
+Memoization
+
+Debounce
+
+Throttle
+
+Currying
+
+Function Composition
+
+Async JavaScript
+
+Promise.all()
+
+Promise.race()
+
+Sleep
+
+Promise Timeout
+
+Retry API Request
+
+Parallel API Calls
+
+Reset progress
+
+## My recommendation
+
+Follow this order:
+
+1. First complete 30–40 Easy questions.
+2. Practise array methods and string manipulation.
+3. Move to closures and higher-order functions.
+4. Practise promises and asynchronous JavaScript.
+5. Finally, solve Medium and Hard implementation problems.
+
+One important thing: Don't just read solutions. Try writing the code yourself before checking the answer.
+
+I can also give you a 100-question JavaScript interview challenge with test cases and solutions, arranged from Easy to Hard.
